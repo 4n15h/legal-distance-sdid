@@ -1,0 +1,12 @@
+# --- Restricted raw data: never commit (license terms; see data/raw/rand_firearm/README.md) ---
+data/raw/rand_firearm/*
+!data/raw/rand_firearm/README.md
+
+# --- Processed file with non-firearm counts (all-mechanism minus firearm): rebuilt by code, not published,
+#     because the subtraction could reveal a WONDER-suppressed cell ---
+data/processed/panel_1979_2020_by_intent.csv
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

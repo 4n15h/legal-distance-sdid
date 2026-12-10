@@ -1,0 +1,3 @@
+# Python 3.9.6 (versions used to build data/processed/)
+pandas==2.3.3
+numpy==1.26.4

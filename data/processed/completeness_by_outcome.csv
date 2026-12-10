@@ -1,0 +1,11 @@
+outcome,years,complete_states,incomplete
+fa_total,1979-2019,51,
+fa_total,1999-2019,51,
+fa_hom,1979-2019,42,Delaware; Hawaii; Maine; Montana; New Hampshire; North Dakota; South Dakota; Vermont; Wyoming
+fa_hom,1999-2019,42,Delaware; Hawaii; Maine; Montana; New Hampshire; North Dakota; South Dakota; Vermont; Wyoming
+fa_sui,1979-2019,50,District of Columbia
+fa_sui,1999-2019,50,District of Columbia
+nfa_hom,1979-2019,42,Delaware; Hawaii; Maine; Montana; New Hampshire; North Dakota; South Dakota; Vermont; Wyoming
+nfa_hom,1999-2019,42,Delaware; Hawaii; Maine; Montana; New Hampshire; North Dakota; South Dakota; Vermont; Wyoming
+nfa_sui,1979-2019,50,District of Columbia
+nfa_sui,1999-2019,50,District of Columbia

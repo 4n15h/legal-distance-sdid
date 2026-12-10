@@ -1,0 +1,18 @@
+check,result,status,note
+non-numeric Deaths / Population cells,"{'Deaths': 0, 'Population': 0}",pass,
+Crude Rate cells marked by WONDER (Unreliable/Suppressed/etc.),0,pass,values seen: []
+units,51,pass,50 states + DC expected
+years,1999-2020 (22),pass,
+duplicate state-years,0,pass,
+state-years missing from the grid,0,pass,"export used 'Show Suppressed: False' and 'Show Zero Values: False', so a suppressed or zero cell would be a MISSING ROW, not a marked cell; this grid check is what catches it"
+"minimum deaths in a state-year, 1999-2019",28,pass,"5 smallest: [['Hawaii', 2005, 28], ['Hawaii', 2006, 33], ['Rhode Island', 2011, 33], ['Rhode Island', 2014, 34], ['Rhode Island', 2003, 35]]. WONDER flags rates on <20 deaths as unreliable and suppresses 1-9"
+"state-years with <20 deaths, 1999-2019",0,pass,
+"state-years with <50 deaths, 1999-2019",36,pass,informational: small counts = noisy log rate (Poisson sd of log rate ~ 1/sqrt(deaths))
+recomputed rate vs WONDER Crude Rate (max abs diff per 100k),5.50e-10,pass,
+year-over-year population changes > 4%,3,FLAG,Louisiana 2006: -6.0%; Nevada 2001: +5.0%; Nevada 2004: +4.3%
+population source seams,2000 & 2010 = April 1 Census counts; other years July 1 estimates,pass,"per WONDER caveat 5; small seam, absorbed by SDID year effects since it hits all states the same year"
+state rows sum to WONDER state totals,0,pass,
+all rows sum to WONDER national total,736979 vs 736979,pass,
+US firearm deaths 2019 / 2020,39707 / 45222,pass,"compare to NCHS published totals (39,707 / 45,222)"
+CDC R99 caveats touching the window,"GA 2008-09, NJ 2009, CA 2000-01",pass,ill-defined-cause coding may move a few firearm deaths out of the count; listed in WONDER caveats 2-4
+raw file sha256,de639198a696d5871a1411a13e11757503bd6894aa713a241e7ced6412dd7189,info,"Underlying Cause of Death, 1999-2020.csv"
