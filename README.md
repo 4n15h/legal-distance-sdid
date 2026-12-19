@@ -1,8 +1,8 @@
-# Data repository: How Differences in Law Shape the Accuracy of Policy Evaluation
+# Repository: How Differences in Law Shape the Accuracy of Policy Evaluation
 
-Data for an undergraduate honors thesis (DATA H195A, UC Berkeley; advisor: Diag Davenport) on whether legal
-differences between a state and its synthetic comparison predict error in Synthetic Difference-in-Differences estimates.
-This repository holds the **data, the code that cleans it, and its documentation**.
+Repository for undergraduate honors thesis on whether legal differences between a state and its synthetic comparison unit predict error in Synthetic Difference-in-Differences estimates.
+
+This repository holds the data, cleaning process, and the documentation. 
 
 ## Layout
 
